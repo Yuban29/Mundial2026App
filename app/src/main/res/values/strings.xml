@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mundial 2026</string>
+    <string name="search_hint">Buscar equipo...</string>
+    <string name="no_teams_found">No se encontraron equipos</string>
+    <string name="confederation">Confederación</string>
+    <string name="fifa_ranking">Ranking FIFA</string>
+    <string name="coach">Entrenador</string>
+    <string name="stadium">Estadio</string>
+    <string name="best_result">Mejor resultado</string>
+    <string name="star_players">Jugadores estrella</string>
+    <string name="about_team">Sobre el equipo</string>
+</resources>
